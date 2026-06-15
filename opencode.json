@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "ai-vision-mcp": {
+      "type": "local",
+      "command": ["npx", "-y", "ai-vision-mcp"],
+      "environment": {
+        "IMAGE_PROVIDER": "google",
+        "VIDEO_PROVIDER": "google",
+        "GEMINI_API_KEY": "AIzaSyBDEVWP7Coa8_xBUy_fVCYcr7vSrK7ueGc"
+      },
+      "timeout": 300000
+    }
+  }
+}
